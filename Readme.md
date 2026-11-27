@@ -2,7 +2,7 @@
 
 ## DAA Practical Termwork | Academic Year 2026–27
 
-![G. Rohith Redy - Marwadi University](Images/rohi.jpeg)
+![G. Rohith Reddy - Marwadi University](./Images/rohi.jpeg)
 
 **Marwadi University**  
 Department of Computer Science and Engineering (AI)
@@ -17,6 +17,8 @@ Department of Computer Science and Engineering (AI)
 - **Lab Batch:** A
 - **University:** Marwadi University
 - **Academic Year:** 2026–27
+- **Subject Name:** Design and Analysis of Algorithms
+- **Subject Code:** 01AI0506
 
 ---
 
